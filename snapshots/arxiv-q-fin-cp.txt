@@ -5,16 +5,3 @@ LLM Agent Performance on Obfuscated Financial Data
 Calibration of the Hull-White One-Factor Model for amortizing Bermudan swaptions: How much calibration is actually necessary?
 Delta-Vega Hedging with Deep Reinforcement Learning: From Simulation to Reality
 A Kernel Framework for Linear Operator Equations
-Design an Algorithmic Stablecoin based on a Predictive PID Controller
-Critical step size of stochastic gradient descent for a linear neuron: an exact solution and the role of the input spectrum
-CCFinance: Reconstructing Financial News Samples from Web Archives
-Wasserstein Penalisation as an Endogenous Breadth Constraint in Penalised Mean-Variance Portfolio Selection
-Marked INAR model and the rough Hawkes--Heston limit
-Know When to Abstain: Conformal Confidence Estimation for Text-to-SQL
-Gated Payoff-Weighted Net Profit Maximization For Online Portfolio Selection With Transaction Costs
-Do Econophysics-Inspired Inputs Improve Neural Covariance Forecasting? A Leakage-Free Walk-Forward Study of Intraday DJIA Data
-Error analysis for the numerical approximation of the quantile hedging problem
-Distributional Deep Hedging
-VerifiQuant: Governance-by-Execution for Financial LLM Workflows
-Bottlenecked: The Capital Cost of Protected DeFi Lending
-Held-to-Maturity Accounting: Hidden Losses and Systemic Fragility

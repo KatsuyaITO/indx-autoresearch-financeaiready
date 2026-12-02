@@ -2,6 +2,8 @@
 Unifying Numerai and Signals
 17 FEB 2026 • 4 MIN READ FEATURED
 NumerCon 2026: Genesis to Singularity
+1 DEC 2026 • 1 MIN READ
+Numerai Monthly: Atomic Blockchain Staking, Tournament Roadmap, Signals Migration
 12 NOV 2026 • 4 MIN READ
 Atomic Blockchain Staking
 3 NOV 2026 • 2 MIN READ
@@ -26,5 +28,3 @@ Numerai Monthly: UX Improvements, Atomic Staking Progress, Agentic Adoption, CoE
 Numerai Monthly: Signals Season Resolved, CoE Funding, UX Upgrades, Earlier Rounds
 4 MAR 2026 • 1 MIN READ
 Numerai Monthly: Tournament Growth, Media, Community Events
-3 FEB 2026 • 1 MIN READ
-Numerai Monthly: NumerCon, Agents, Staking, Risk, $1M NMR Buyback

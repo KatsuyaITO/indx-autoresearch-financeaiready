@@ -4,6 +4,10 @@ Resource
 The best AI tools for financial analysis transform deal execution and market research. Compare the top platforms to find the right fit for your workflow.
 Read More
 Resource
+11.25.2026
+How to Use AI for Pitch Decks
+A step-by-step workflow for building pitch decks with AI, from source gathering to final verification.
+Resource
 11.06.2026
 7 Best Investment Modeling Software Tools for Deal Teams
 Compare AI investment modeling software, from platforms like Hebbia to Excel add-ins and planning tools.
@@ -17,12 +21,12 @@ Top 9 AlphaSense Competitors for Financial Research and Intelligence
 AlphaSense isn’t the only option for financial research. Here’s how the top competitors stack up on data coverage, AI capabilities, and workflow automation.
 Resource
 10.20.2026
-The 10 Best AI Document Analysis Tools in 2027
-Compare AI document analysis platforms by capabilities, use cases, and key features.
-Resource
-10.20.2026
 9 Best AI-Powered Enterprise Search Tools in 2027
 AI-powered enterprise search tools help finance teams find critical information across large sets of private documents and data.
+Resource
+10.20.2026
+The 10 Best AI Document Analysis Tools in 2027
+Compare AI document analysis platforms by capabilities, use cases, and key features.
 Resource
 10.20.2026
 Top 8 Rogo Competitors for Finance Teams
@@ -43,10 +47,6 @@ Resource
 08.27.2026
 11 Best Financial Risk Management Software Tools for Credit, PE, and IB
 From credit monitoring to deal execution, find the tools built for high-stakes finance that deliver accuracy, speed, and genuine edge.
-Resource
-08.26.2026
-The Top 10 AI Solutions for Due Diligence
-AI solutions for due diligence help deal teams review entire data rooms in hours instead of weeks. Compare 10 leading tools across M&A, legal, financial, and compliance workflows to find the right fit for your team.
 Resource
 08.26.2026
 The Best Credit Agreement Software for Faster Covenant Tracking

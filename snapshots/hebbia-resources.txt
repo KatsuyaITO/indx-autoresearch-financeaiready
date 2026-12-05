@@ -1,12 +1,20 @@
 Resources
 Resource
-10 Best AI Tools for Financial Analysis
-The best AI tools for financial analysis transform deal execution and market research. Compare the top platforms to find the right fit for your workflow.
+The 8 Best Deal Sourcing Software Tools for PE, IB & M&A Teams
+Compare the best deal sourcing software, from private market databases to CRMs and AI platforms, and see where each fits in the stack.
 Read More
+Resource
+12.03.2026
+Mid-Market PE Technology: Key Tools for Every Stage of the Deal
+Mid-market PE firms win on origination edge and the quality of their diligence. The right technology is what makes both possible.
 Resource
 11.25.2026
 How to Use AI for Pitch Decks
 A step-by-step workflow for building pitch decks with AI, from source gathering to final verification.
+Resource
+11.25.2026
+10 Best AI Tools for Financial Analysis
+The best AI tools for financial analysis transform deal execution and market research. Compare the top platforms to find the right fit for your workflow.
 Resource
 11.06.2026
 7 Best Investment Modeling Software Tools for Deal Teams
@@ -21,12 +29,12 @@ Top 9 AlphaSense Competitors for Financial Research and Intelligence
 AlphaSense isn’t the only option for financial research. Here’s how the top competitors stack up on data coverage, AI capabilities, and workflow automation.
 Resource
 10.20.2026
-9 Best AI-Powered Enterprise Search Tools in 2027
-AI-powered enterprise search tools help finance teams find critical information across large sets of private documents and data.
-Resource
-10.20.2026
 The 10 Best AI Document Analysis Tools in 2027
 Compare AI document analysis platforms by capabilities, use cases, and key features.
+Resource
+10.20.2026
+9 Best AI-Powered Enterprise Search Tools in 2027
+AI-powered enterprise search tools help finance teams find critical information across large sets of private documents and data.
 Resource
 10.20.2026
 Top 8 Rogo Competitors for Finance Teams
@@ -43,14 +51,6 @@ Resource
 10.07.2026
 The 7 Best Financial Forecasting Tools
 Explore the leading AI-driven platforms redefining financial forecasting through automated complex modeling and enhanced data precision.
-Resource
-08.27.2026
-11 Best Financial Risk Management Software Tools for Credit, PE, and IB
-From credit monitoring to deal execution, find the tools built for high-stakes finance that deliver accuracy, speed, and genuine edge.
-Resource
-08.26.2026
-The Best Credit Agreement Software for Faster Covenant Tracking
-See which credit agreement platforms private credit, direct lending, and syndicated loan teams trust for faster, more accurate reviews.
 PREVIOUS PAGE
 PAGE
 1

@@ -1,3 +1,7 @@
+What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library
+Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX
+Cost-aware inventory control in RFQ markets
+Spectral pricing of Parisian options under piecewise-constant local volatility
 Nonlinear range accruals under time-dependent local volatility
 Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection
 Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting

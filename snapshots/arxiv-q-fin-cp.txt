@@ -1,3 +1,4 @@
+Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework
 What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library
 Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX
 Cost-aware inventory control in RFQ markets
@@ -5,9 +6,3 @@ Spectral pricing of Parisian options under piecewise-constant local volatility
 Nonlinear range accruals under time-dependent local volatility
 Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection
 Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting
-Reinforcement Learning of Active Weights for Portfolio Optimization
-Geometry-Adapted Spectral Pricing of Two-Asset Knockout Options
-Geometric Centering in Generalized Cox-Ross-Rubinstein Trees
-VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting
-From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin
-Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics

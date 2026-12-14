@@ -1,3 +1,5 @@
+Feynman-Kac forward-backward interference for quantum option pricing
+What Can Machine Learning Learn About Bitcoin's Next-Day Direction?
 Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost
 Exact Simulation of the SABR Model: The General Case
 rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics
@@ -7,5 +9,3 @@ What Would a Specification Have Caught? An Empirical Census of Degenerate-State 
 Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX
 Cost-aware inventory control in RFQ markets
 Spectral pricing of Parisian options under piecewise-constant local volatility
-Nonlinear range accruals under time-dependent local volatility
-Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection

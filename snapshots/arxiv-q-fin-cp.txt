@@ -1,3 +1,8 @@
+Factor-splitting tensor trains for high-accuracy pricing of worst-of autocallables
+Spectral pricing of Asian options under tiled local volatility
+Markovian Anticipated Backward Stochastic Differential Equations and Their Time Discretization
+Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days
+Fourier-cosine Tensor Trains for Density Recovery and Expectation Calculation
 Feynman-Kac forward-backward interference for quantum option pricing
 What Can Machine Learning Learn About Bitcoin's Next-Day Direction?
 Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost
@@ -5,7 +10,3 @@ Exact Simulation of the SABR Model: The General Case
 rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics
 Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains
 Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework
-What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library
-Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX
-Cost-aware inventory control in RFQ markets
-Spectral pricing of Parisian options under piecewise-constant local volatility

@@ -1,3 +1,6 @@
+Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion
+LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction
+Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review
 Factor-splitting tensor trains for high-accuracy pricing of worst-of autocallables
 Spectral pricing of Asian options under tiled local volatility
 Markovian Anticipated Backward Stochastic Differential Equations and Their Time Discretization
@@ -9,4 +12,3 @@ Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclo
 Exact Simulation of the SABR Model: The General Case
 rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics
 Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains
-Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework

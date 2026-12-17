@@ -1,3 +1,4 @@
+Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback
 Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion
 LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction
 Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review

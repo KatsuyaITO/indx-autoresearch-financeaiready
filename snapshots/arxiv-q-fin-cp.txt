@@ -1,3 +1,6 @@
+AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing
+Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests
+Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators
 Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback
 Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion
 LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction
@@ -9,7 +12,3 @@ Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift:
 Fourier-cosine Tensor Trains for Density Recovery and Expectation Calculation
 Feynman-Kac forward-backward interference for quantum option pricing
 What Can Machine Learning Learn About Bitcoin's Next-Day Direction?
-Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost
-Exact Simulation of the SABR Model: The General Case
-rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics
-Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains

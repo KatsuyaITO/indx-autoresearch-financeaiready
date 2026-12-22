@@ -1,3 +1,6 @@
+Stop-Gradient Compound BSDEs for Path-Dependent Optimal Stopping: Interface Bias and Error Analysis
+Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book
+FNUG: Factor-Neutral Update Gating for Anchored Option Hedging
 AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing
 Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests
 Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators
@@ -10,5 +13,3 @@ Spectral pricing of Asian options under tiled local volatility
 Markovian Anticipated Backward Stochastic Differential Equations and Their Time Discretization
 Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days
 Fourier-cosine Tensor Trains for Density Recovery and Expectation Calculation
-Feynman-Kac forward-backward interference for quantum option pricing
-What Can Machine Learning Learn About Bitcoin's Next-Day Direction?

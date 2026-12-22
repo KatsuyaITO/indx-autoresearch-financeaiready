@@ -1,3 +1,7 @@
+Do Large Return Movements Strengthen Global Equity Connectedness? Evidence from Developed Markets and India
+Yield, Exit Liquidity and Looping in Tokenised Real-World-Asset Funds: A Stock-Flow Simulation of Seventeen Funds on Solana Lending Venues
+Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model
+Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR
 Stop-Gradient Compound BSDEs for Path-Dependent Optimal Stopping: Interface Bias and Error Analysis
 Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book
 FNUG: Factor-Neutral Update Gating for Anchored Option Hedging
@@ -8,8 +12,3 @@ Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evol
 Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion
 LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction
 Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review
-Factor-splitting tensor trains for high-accuracy pricing of worst-of autocallables
-Spectral pricing of Asian options under tiled local volatility
-Markovian Anticipated Backward Stochastic Differential Equations and Their Time Discretization
-Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days
-Fourier-cosine Tensor Trains for Density Recovery and Expectation Calculation

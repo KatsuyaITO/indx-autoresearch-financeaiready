@@ -1,3 +1,8 @@
+Neural De-Americanisation for Implied Volatility
+Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process
+Taming SANOS: Calibration by Discrete Local Volatility
+Additive Mixtures for Fast S&P 500/VIX Joint Calibration
+Entropy and Randomness of Financial Time Series: Models, Tests, Applications
 Do Large Return Movements Strengthen Global Equity Connectedness? Evidence from Developed Markets and India
 Yield, Exit Liquidity and Looping in Tokenised Real-World-Asset Funds: A Stock-Flow Simulation of Seventeen Funds on Solana Lending Venues
 Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model
@@ -9,6 +14,3 @@ AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing
 Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests
 Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators
 Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback
-Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion
-LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction
-Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review

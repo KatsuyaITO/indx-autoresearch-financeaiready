@@ -1,3 +1,4 @@
+SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing
 Neural De-Americanisation for Implied Volatility
 Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process
 Taming SANOS: Calibration by Discrete Local Volatility
@@ -13,4 +14,3 @@ FNUG: Factor-Neutral Update Gating for Anchored Option Hedging
 AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing
 Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests
 Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators
-Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback

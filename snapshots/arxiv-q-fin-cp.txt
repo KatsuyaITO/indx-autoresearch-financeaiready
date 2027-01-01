@@ -1,10 +1,7 @@
+Interest-rate sensitivities of extrapolated discount curves
+What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation
 CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval
 When Backtests Lie: Execution Assumptions in Learned Market Making
 Collective Dynamics and Transitions of Market States in Eigen-Entropy Space
 Non-Conservative Sinkhorn: Optimal Transport with Dissipation
 SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing
-Neural De-Americanisation for Implied Volatility
-Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process
-Taming SANOS: Calibration by Discrete Local Volatility
-Additive Mixtures for Fast S&P 500/VIX Joint Calibration
-Entropy and Randomness of Financial Time Series: Models, Tests, Applications

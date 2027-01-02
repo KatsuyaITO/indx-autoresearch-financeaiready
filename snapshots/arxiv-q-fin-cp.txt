@@ -1,7 +1,7 @@
+Functional ANOVA Regression with a Frozen Tabular Foundation Model
 Interest-rate sensitivities of extrapolated discount curves
 What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation
 CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval
 When Backtests Lie: Execution Assumptions in Learned Market Making
 Collective Dynamics and Transitions of Market States in Eigen-Entropy Space
 Non-Conservative Sinkhorn: Optimal Transport with Dissipation
-SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing
